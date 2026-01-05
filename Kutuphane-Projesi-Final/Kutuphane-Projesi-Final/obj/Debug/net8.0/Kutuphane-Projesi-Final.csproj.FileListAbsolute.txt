@@ -1,0 +1,14 @@
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.AssemblyInfoInputs.cache
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.AssemblyInfo.cs
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.csproj.CoreCompileInputs.cache
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\bin\Debug\net8.0\Kutuphane-Projesi-Final.exe
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\bin\Debug\net8.0\Kutuphane-Projesi-Final.deps.json
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\bin\Debug\net8.0\Kutuphane-Projesi-Final.runtimeconfig.json
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\bin\Debug\net8.0\Kutuphane-Projesi-Final.dll
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\bin\Debug\net8.0\Kutuphane-Projesi-Final.pdb
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.dll
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\refint\Kutuphane-Projesi-Final.dll
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.pdb
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\Kutuphane-Projesi-Final.genruntimeconfig.cache
+C:\Users\Gülsu\Desktop\DERSLER\nesneye yönelik\Kutuphane-Projesi-Final\Kutuphane-Projesi-Final\obj\Debug\net8.0\ref\Kutuphane-Projesi-Final.dll
